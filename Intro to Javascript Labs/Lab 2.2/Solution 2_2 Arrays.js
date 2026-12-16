@@ -43,12 +43,17 @@ answer5Element3.innerText = animalsArray[2];
 
 //Problem 6
 let textBox6 = document.getElementById("problem6");
-let text = textBox6.innerText;
-let toRemove = [" ", ",", "."];
-let cleanedText = [text].filter(char => !toRemove.includes(char)).join("");
+let fullText = textBox6.innerText;
+var wordArray = fullText.split(" ");
 
 let answer6 = document.getElementById("answer6");
-answer6.innerText = cleanedText;
+answer6.innerText = wordArray.length;
 
 //Problem 7
- 
+var elementArray = document.getElementsByClassName("problem-7");
+console.log(elementArray.length);
+for(let i = 0; i < elementArray.length; i++)
+{
+  elementArray[i].style.backgroundColor = "rgb(204, 31, 204)";
+  elementArray[i].style.color = "white";
+}
